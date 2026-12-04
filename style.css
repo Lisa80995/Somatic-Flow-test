@@ -115,13 +115,14 @@ p { margin: 0 0 1.6rem; }
 .testimonials { background: var(--petrol-800); }
 .fuer-wen, .offer { background: var(--petrol-flow); }
 .quote-main { margin: 0 0 clamp(4rem, 8vw, 6rem); max-width: 52rem; }
-.quote-main p { font-family: var(--serif); font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.65; color: var(--ivory); margin: 0; }
+.quote-main p { font-family: var(--serif); font-size: clamp(1.25rem, 1.8vw, 1.4rem); line-height: 1.65; color: var(--ivory); margin: 0; }
 .quotes-side { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); }
 .quotes-side blockquote { margin: 0; padding-top: 2rem; border-top: 1px solid rgba(183,155,100,.4); }
 .quotes-side p { margin: 0; font-family: var(--serif); font-size: 1.125rem; line-height: 1.65; }
 
 .recognition { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3rem; }
-.recognition li { font-family: var(--serif); font-size: clamp(1.35rem, 2.4vw, 1.7rem); line-height: 1.6; color: var(--ivory); }
+.recognition li { list-style: none; font-family: var(--serif); font-size: clamp(1.35rem, 2.4vw, 1.7rem); line-height: 1.6; color: var(--ivory); padding: 0; border: 0; }
+.recognition li::before, .recognition li::after { content: none; display: none; }
 
 .about { background: var(--petrol-800); }
 .offer-group { margin-bottom: 3.5rem; }
